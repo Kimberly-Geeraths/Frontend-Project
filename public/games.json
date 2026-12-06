@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "The Blood of Dawnwalker",
+    "genre": "RPG",
+    "releaseYear": 2026,
+    "image": "/images/theBloodOfDawnWalker.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Avowed",
+    "genre": "RPG",
+    "releaseYear": 2025,
+    "image": "/images/Avowed.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Assassin's Creed Odyssey",
+    "genre": "Action RPG",
+    "releaseYear": 2018,
+    "image": "/images/AC.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Dying Light: The Beast",
+    "genre": "Survival Horror",
+    "releaseYear": 2025,
+    "image": "/images/DLTheBeast.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Kingdom Come: Deliverance 2",
+    "genre": "RPG",
+    "releaseYear": 2025,
+    "image": "/images/KCD2.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Clair Obscur: Expedition 33",
+    "genre": "RPG",
+    "releaseYear": 2025,
+    "image": "/images/Ex33.jpg"
+  }
+]
